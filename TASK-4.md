@@ -5,4 +5,5 @@
 ## You  need  to  initially  clean  the  text  data  and  apply  the  techniques  we have learned  for transforming the text data into numeric format (TFIDF, Count_Vectorizer,...)
 ## Evaluate the model and try to interpret the result.
 ## CODE:
+![](https://user-images.githubusercontent.com/66696754/86706024-1852a080-bfdc-11ea-936f-40fde87335e3.png)
 ## OUTPUT:
