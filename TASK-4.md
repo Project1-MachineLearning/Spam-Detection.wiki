@@ -6,4 +6,5 @@
 ## Evaluate the model and try to interpret the result.
 ## CODE:
 ![](https://user-images.githubusercontent.com/66696754/86706024-1852a080-bfdc-11ea-936f-40fde87335e3.png)
+![](https://user-images.githubusercontent.com/66696754/86706033-1983cd80-bfdc-11ea-9916-1b5bdcf94eb1.png)
 ## OUTPUT:
